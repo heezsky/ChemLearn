@@ -1,0 +1,7 @@
+Flask
+gunicorn
+python-dotenv
+tzdata
+# Only needed when SUPABASE_URL / SUPABASE_SECRET_KEY are set
+supabase
+pytest

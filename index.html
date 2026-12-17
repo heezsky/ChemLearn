@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#221a63"><meta name="description" content="ChemLearn Chemistry Learning Library">
+  <title>ChemLearn | Chemistry Learning Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/webp" href="static/santolan-high-school-logo.webp">
+  <link rel="shortcut icon" type="image/webp" href="static/santolan-high-school-logo.webp">
+  <link rel="apple-touch-icon" href="static/santolan-high-school-logo.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home" data-view="home"><img class="brand-logo" src="static/santolan-high-school-logo.webp" alt="Santolan High School logo"><span class="brand-name">Chem<span>Learn</span><small>CHEMISTRY LEARNING LIBRARY</small></span></a>
+  <nav aria-label="Main navigation">
+    <button class="nav-btn active" data-view="home">Home</button>
+    <button class="nav-btn" data-view="library">Learning Library</button>
+    <button class="nav-btn" data-view="videos">Video Lessons</button>
+    <button class="nav-btn" data-view="admin">Admin</button>
+  </nav>
+</header>
+<main>
+  <section class="screen active" id="view-home">
+    <div class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span></span> YOUR DIGITAL CHEMISTRY COMPANION</div>
+        <h1>Explore chemistry.<br><em>Learn at your own pace.</em></h1>
+        <p class="intro">Access chemistry modules and video lessons in one organized learning hub. Review topics, strengthen your understanding, and study whenever you need.</p>
+        <div class="hero-actions"><button class="btn primary" data-view="library">Explore learning library <b>→</b></button><button class="text-btn" data-view="admin">Administrator access <span>↗</span></button></div>
+        <div class="hero-note"><span class="tiny-check"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span> Organized learning materials · Easy access · Student-friendly</div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="molecule"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg></div><div class="floating-card card-top"><span class="float-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5C5 4.5 8.5 4.5 12 6.5c3.5-2 7-2 9.5-1v13c-2.5-1-6-1-9.5 1-3.5-2-7-2-9.5-1z"/><path d="M12 6.5v13"/></svg></span><span><b>Learning modules</b><small>Lessons and references</small></span></div><div class="floating-card card-bottom"><span class="float-icon green"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Study anywhere</b><small>Open your materials online</small></span></div><div class="atom-dot dot-one"></div><div class="atom-dot dot-two"></div></div>
+    </div>
+    <div class="home-bottom"><div><span class="eyebrow">A BETTER WAY TO STUDY</span><h2>Everything you need to keep learning.</h2></div><div class="feature-grid"><article class="feature"><span class="feature-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><h3>Organized topics</h3><p>Browse materials by learning level and subject area.</p></article><article class="feature"><span class="feature-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span><h3>Quick discovery</h3><p>Find a lesson using the search and category filters.</p></article><article class="feature"><span class="feature-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.2l6 3.8-6 3.8z" fill="currentColor"/></svg></span><h3>Video lessons</h3><p>Watch topic-based chemistry explanations alongside your reading materials.</p></article></div></div>
+  </section>
+
+  <section class="screen" id="view-library">
+    <div class="page-head"><div><div class="eyebrow">STUDENT PORTAL / LEARNING LIBRARY</div><h1>Learning Library</h1><p class="intro">Choose a topic to open its modules, videos, pathways, and simulations in one place.</p></div><div class="resource-count"><b id="module-count">18</b><span>topics</span></div></div>
+    <div class="library-tools"><label class="searchbox"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span><input id="search" type="search" placeholder="Search topics..." aria-label="Search topics"></label><div class="lvl-filter" id="lvl-filter" role="group" aria-label="Filter by level"><button type="button" class="lvl-chip active" data-lvl="all">All levels</button><button type="button" class="lvl-chip" data-lvl="Middle School">Middle School</button><button type="button" class="lvl-chip" data-lvl="High School">High School</button><button type="button" class="lvl-chip" data-lvl="Advanced">Advanced</button></div></div>
+    <div id="topic-overview"><p class="loading">Loading topics…</p></div>
+    <p class="empty" id="empty-state" hidden>No topics match your search.</p>
+  </section>
+
+  <section class="screen" id="view-topic"><div id="topic-content"></div></section>
+
+  <section class="screen" id="view-videos">
+    <div class="page-head"><div><div class="eyebrow">STUDENT PORTAL / WATCH AND LEARN</div><h1>Video Lessons</h1><p class="intro">Watch selected chemistry explanations that support the topics in the PDF library.</p></div><div class="resource-count"><b id="video-count">6</b><span>video lessons</span></div></div>
+    <div class="video-note">Videos are streamed from their original educational publishers. An internet connection is required.</div>
+    <div class="video-grid" id="video-grid">
+    </div>
+    <p class="video-attribution">Video lessons are streamed from Tyler DeWitt’s educational chemistry channel. <a href="https://www.youtube.com/@tdewitt451" target="_blank" rel="noopener">Browse more Tyler DeWitt chemistry lessons ↗</a></p>
+  </section>
+
+  <section class="screen" id="view-admin">
+    <div id="admin-login-wrap" class="admin-login-layout"><div class="admin-intro"><div class="eyebrow">SECURE ACCESS</div><h1>Administrator<br><em>Portal</em></h1><p class="intro">Sign in to access the administrator view of the Chemistry Learning Library.</p><div class="admin-graphic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.6A2 2 0 0 0 6.3 21.5h11.4a2 2 0 0 0 1.7-2.9L14 9.2V3"/><path d="M7.5 15h9"/></svg><span>ADMIN</span></div></div>
+      <form id="admin-login" class="login-card"><div class="login-symbol"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg></div><h2>Welcome back</h2><p>Enter your administrator credentials to continue.</p><label class="field"><span>Username</span><input name="username" autocomplete="username" placeholder="Enter username" required></label><label class="field"><span>Password</span><input name="password" type="password" autocomplete="current-password" placeholder="Enter password" required></label><p class="form-error" id="login-error" role="alert"></p><button class="btn primary full" type="submit">Sign in to dashboard <b>→</b></button><div class="secure-note"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg> Authorized administrator access only</div></form>
+    </div>
+    <div id="admin-dashboard" hidden><div class="page-head admin-page-head"><div><div class="eyebrow">ADMINISTRATOR / OVERVIEW</div><h1>Dashboard</h1><p class="intro">Overview of the chemistry learning resources available in the system.</p></div><button class="btn outline" id="admin-logout">Log out ↗</button></div><div class="admin-stats"><article><span class="stat-icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5C5 4.5 8.5 4.5 12 6.5c3.5-2 7-2 9.5-1v13c-2.5-1-6-1-9.5 1-3.5-2-7-2-9.5-1z"/><path d="M12 6.5v13"/></svg></span><b id="admin-total">43</b><small>Total learning resources</small></article><article><span class="stat-icon aqua"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><b id="admin-categories">5</b><small>Learning categories</small></article><article><span class="stat-icon gold"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M10 8.2l6 3.8-6 3.8z" fill="currentColor"/></svg></span><b id="admin-video-total">4</b><small>Video lessons</small></article></div><div class="admin-section-head"><div><h2>Learning resources</h2><p>Review the materials currently available to students.</p></div><button class="btn primary" data-view="library">View student library →</button></div><div class="admin-table-wrap"><table><thead><tr><th>RESOURCE TITLE</th><th>CATEGORY</th><th>RESOURCE TYPE</th><th>ACCESS</th></tr></thead><tbody id="admin-table"></tbody></table></div><p class="admin-footnote">The administrator account provides access to this overview. Student accounts can browse and open the published learning materials.</p></div>
+  </section>
+</main>
+<footer class="footer"><span class="footer-brand"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6.2L4.6 18.6A2 2 0 0 0 6.3 21.5h11.4a2 2 0 0 0 1.7-2.9L14 9.2V3"/><path d="M7.5 15h9"/></svg> ChemLearn</span><span>CHEMISTRY LEARNING LIBRARY</span><span>Learn • Explore • Understand</span></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>

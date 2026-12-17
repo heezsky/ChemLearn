@@ -1,0 +1,803 @@
+{
+  "subject": "Chemistry",
+  "levels": [
+    {
+      "name": "Middle School",
+      "topics": [
+        "the-atom",
+        "chemical-reactions",
+        "energy-phases",
+        "properties-of-water",
+        "matter-change",
+        "making-measurements"
+      ]
+    },
+    {
+      "name": "High School",
+      "topics": [
+        "periodic-table",
+        "organic-chemistry",
+        "solutions-concentration",
+        "macromolecules",
+        "acids-bases",
+        "chemical-bonding"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "topics": [
+        "rates-of-reactions",
+        "thermodynamics",
+        "le-chateliers-principle",
+        "nuclear-chemistry",
+        "chemical-kinetics",
+        "thermodynamics-acidity"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "the-atom",
+      "title": "The Atom",
+      "level": "Middle School",
+      "summary": "Protons, neutrons, electrons, and how atoms are built.",
+      "texts": [
+        {
+          "title": "Middle School · The Atom",
+          "file": "Middle_School_The_Atom.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "Qf07-8Jhhpc",
+          "title": "Ionic Bonding Introduction",
+          "author": "Tyler DeWitt"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "build-an-atom",
+          "title": "Build an Atom",
+          "type": "Interactive"
+        },
+        {
+          "slug": "isotopes-and-atomic-mass",
+          "title": "Isotopes and Atomic Mass",
+          "type": "Simulation"
+        },
+        {
+          "slug": "rutherford-scattering",
+          "title": "Rutherford Scattering",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "foundations"
+    },
+    {
+      "id": "chemical-reactions",
+      "title": "Chemical Reactions",
+      "level": "Middle School",
+      "summary": "How substances change into new substances, and how to recognize it.",
+      "texts": [
+        {
+          "title": "Middle School · Chemical Reactions",
+          "file": "Middle_School_Chemical_Reactions.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "JpoOfrPKgmM",
+          "title": "Reaction Rate Factors and Collision Theory",
+          "author": "The Organic Chemistry Tutor"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "balancing-chemical-equations",
+          "title": "Balancing Chemical Equations",
+          "type": "Interactive"
+        },
+        {
+          "slug": "reactants-products-and-leftovers",
+          "title": "Reactants, Products and Leftovers",
+          "type": "Simulation"
+        },
+        {
+          "slug": "build-a-molecule",
+          "title": "Build a Molecule",
+          "type": "Interactive"
+        }
+      ],
+      "pathway": "foundations"
+    },
+    {
+      "id": "energy-phases",
+      "title": "Energy & Phases",
+      "level": "Middle School",
+      "summary": "Melting, freezing, boiling and the energy behind phase changes.",
+      "texts": [
+        {
+          "title": "Middle School · Energy and Phase Changes",
+          "file": "Middle_School_Energy_and_Phase_Changes.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "ANi709tQKik",
+          "title": "States of Matter",
+          "author": "Crash Course Kids"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "states-of-matter",
+          "title": "States of Matter",
+          "type": "Simulation"
+        },
+        {
+          "slug": "energy-forms-and-changes",
+          "title": "Energy Forms and Changes",
+          "type": "Simulation"
+        },
+        {
+          "slug": "gas-properties",
+          "title": "Gas Properties",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "foundations"
+    },
+    {
+      "id": "properties-of-water",
+      "title": "Properties of Water",
+      "level": "Middle School",
+      "summary": "Why water’s polarity gives it such unusual properties.",
+      "texts": [
+        {
+          "title": "Middle School · Properties of Water",
+          "file": "Middle_School_Properties_of_Water.pdf"
+        }
+      ],
+      "videos": [],
+      "simulations": [
+        {
+          "slug": "molecule-polarity",
+          "title": "Molecule Polarity",
+          "type": "Simulation"
+        },
+        {
+          "slug": "sugar-and-salt-solutions",
+          "title": "Sugar and Salt Solutions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "states-of-matter",
+          "title": "States of Matter",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "foundations"
+    },
+    {
+      "id": "matter-change",
+      "title": "Matter & Change",
+      "level": "Middle School",
+      "summary": "States of matter and physical versus chemical changes.",
+      "texts": [
+        {
+          "title": "Middle School · Matter and Change",
+          "file": "Middle_School_Matter_and_Change.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "ANi709tQKik",
+          "title": "States of Matter and Changes",
+          "author": "Crash Course Kids"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "states-of-matter",
+          "title": "States of Matter",
+          "type": "Simulation"
+        },
+        {
+          "slug": "density",
+          "title": "Density",
+          "type": "Simulation"
+        },
+        {
+          "slug": "build-a-molecule",
+          "title": "Build a Molecule",
+          "type": "Interactive"
+        }
+      ],
+      "pathway": "foundations"
+    },
+    {
+      "id": "making-measurements",
+      "title": "Making Measurements",
+      "level": "Middle School",
+      "summary": "Read measurement scales and report values with the right units.",
+      "texts": [
+        {
+          "title": "Middle School · Making Measurements",
+          "file": "Middle_School_Making_Measurements.pdf"
+        }
+      ],
+      "videos": [],
+      "simulations": [
+        {
+          "slug": "density",
+          "title": "Density",
+          "type": "Simulation"
+        },
+        {
+          "slug": "under-pressure",
+          "title": "Under Pressure",
+          "type": "Simulation"
+        },
+        {
+          "slug": "concentration",
+          "title": "Concentration",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "foundations"
+    },
+    {
+      "id": "periodic-table",
+      "title": "The Periodic Table",
+      "level": "High School",
+      "summary": "Groups, periods, and trends in atomic structure.",
+      "texts": [
+        {
+          "title": "02 · Atomic structure lesson",
+          "file": "02_Atomic_structure_lesson.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "0RRVV4DiOM0",
+          "title": "The Periodic Table",
+          "author": "Crash Course Chemistry"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "build-an-atom",
+          "title": "Build an Atom",
+          "type": "Interactive"
+        },
+        {
+          "slug": "isotopes-and-atomic-mass",
+          "title": "Isotopes and Atomic Mass",
+          "type": "Simulation"
+        },
+        {
+          "slug": "discharge-lamps",
+          "title": "Neon Lights & Other Discharge Lamps",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "structure"
+    },
+    {
+      "id": "organic-chemistry",
+      "title": "Organic Chemistry",
+      "level": "High School",
+      "summary": "Structural features of carbon compounds.",
+      "texts": [
+        {
+          "title": "High School · Organic Chemistry",
+          "file": "High_School_Organic_Chemistry.pdf"
+        }
+      ],
+      "videos": [],
+      "simulations": [
+        {
+          "slug": "build-a-molecule",
+          "title": "Build a Molecule",
+          "type": "Interactive"
+        },
+        {
+          "slug": "molecule-shapes",
+          "title": "Molecule Shapes",
+          "type": "Simulation"
+        },
+        {
+          "slug": "molecule-polarity",
+          "title": "Molecule Polarity",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "structure"
+    },
+    {
+      "id": "solutions-concentration",
+      "title": "Solutions & Concentration",
+      "level": "High School",
+      "summary": "Calculate molarity from solute amount and solution volume.",
+      "texts": [
+        {
+          "title": "High School · Solutions and Concentration",
+          "file": "High_School_Solutions_and_Concentration.pdf"
+        }
+      ],
+      "videos": [],
+      "simulations": [
+        {
+          "slug": "molarity",
+          "title": "Molarity",
+          "type": "Simulation"
+        },
+        {
+          "slug": "concentration",
+          "title": "Concentration",
+          "type": "Simulation"
+        },
+        {
+          "slug": "sugar-and-salt-solutions",
+          "title": "Sugar and Salt Solutions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "beers-law-lab",
+          "title": "Beer's Law Lab",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "structure"
+    },
+    {
+      "id": "macromolecules",
+      "title": "Macromolecules",
+      "level": "High School",
+      "summary": "How repeating units form very large molecules.",
+      "texts": [
+        {
+          "title": "High School · Macromolecules",
+          "file": "High_School_Macromolecules.pdf"
+        }
+      ],
+      "videos": [],
+      "simulations": [
+        {
+          "slug": "build-a-molecule",
+          "title": "Build a Molecule",
+          "type": "Interactive"
+        },
+        {
+          "slug": "molecule-shapes",
+          "title": "Molecule Shapes",
+          "type": "Simulation"
+        },
+        {
+          "slug": "atomic-interactions",
+          "title": "Atomic Interactions",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "structure"
+    },
+    {
+      "id": "acids-bases",
+      "title": "Acids & Bases",
+      "level": "High School",
+      "summary": "pH, acids, bases and how they behave in water.",
+      "texts": [
+        {
+          "title": "High School · Acids and Bases",
+          "file": "High_School_Acids_and_Bases.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "FM2MpMbV0rw",
+          "title": "Acids and Bases Introduction",
+          "author": "The Organic Chemistry Tutor"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "acid-base-solutions",
+          "title": "Acid-Base Solutions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "ph-scale",
+          "title": "pH Scale",
+          "type": "Simulation"
+        },
+        {
+          "slug": "ph-scale-basics",
+          "title": "pH Scale: Basics",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "structure"
+    },
+    {
+      "id": "chemical-bonding",
+      "title": "Chemical Bonding",
+      "level": "High School",
+      "summary": "Compare ionic and covalent bonding models.",
+      "texts": [
+        {
+          "title": "High School · Chemical Bonding",
+          "file": "High_School_Chemical_Bonding.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "Qf07-8Jhhpc",
+          "title": "Ionic Bonding Introduction",
+          "author": "Tyler DeWitt"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "atomic-interactions",
+          "title": "Atomic Interactions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "molecule-polarity",
+          "title": "Molecule Polarity",
+          "type": "Simulation"
+        },
+        {
+          "slug": "molecule-shapes",
+          "title": "Molecule Shapes",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "structure"
+    },
+    {
+      "id": "rates-of-reactions",
+      "title": "Rates of Reactions",
+      "level": "Advanced",
+      "summary": "Interpret reaction rate from a concentration–time graph.",
+      "texts": [
+        {
+          "title": "Advanced · Rates of Reactions",
+          "file": "Advanced_Rates_of_Reactions.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "JpoOfrPKgmM",
+          "title": "Reaction Rate Factors",
+          "author": "The Organic Chemistry Tutor"
+        },
+        {
+          "id": "DY9DnsyHcVY",
+          "title": "Kinetics and Reaction Rates",
+          "author": "Microlearning Daily"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "reactions-and-rates",
+          "title": "Reactions & Rates",
+          "type": "Simulation"
+        },
+        {
+          "slug": "reversible-reactions",
+          "title": "Reversible Reactions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "gas-properties",
+          "title": "Gas Properties",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "energy"
+    },
+    {
+      "id": "thermodynamics",
+      "title": "Thermodynamics",
+      "level": "Advanced",
+      "summary": "Relate enthalpy and entropy to Gibbs energy.",
+      "texts": [
+        {
+          "title": "Advanced · Thermodynamics",
+          "file": "Advanced_Thermodynamics.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "HeKOb3efJmE",
+          "title": "Potential Energy Diagrams",
+          "author": "The Organic Chemistry Tutor"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "energy-forms-and-changes",
+          "title": "Energy Forms and Changes",
+          "type": "Simulation"
+        },
+        {
+          "slug": "gas-properties",
+          "title": "Gas Properties",
+          "type": "Simulation"
+        },
+        {
+          "slug": "atomic-interactions",
+          "title": "Atomic Interactions",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "energy"
+    },
+    {
+      "id": "le-chateliers-principle",
+      "title": "Le Châtelier’s Principle",
+      "level": "Advanced",
+      "summary": "Predict how a system at equilibrium responds to a disturbance.",
+      "texts": [
+        {
+          "title": "Advanced · Le Chatelier's Principle",
+          "file": "Advanced_Le_Chatelier_s_Principle.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "bNcTt3l3Q8k",
+          "title": "Le Chatelier’s Principle",
+          "author": "The Organic Chemistry Tutor"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "reversible-reactions",
+          "title": "Reversible Reactions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "reactions-and-rates",
+          "title": "Reactions & Rates",
+          "type": "Simulation"
+        },
+        {
+          "slug": "gas-properties",
+          "title": "Gas Properties",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "energy"
+    },
+    {
+      "id": "nuclear-chemistry",
+      "title": "Nuclear Chemistry",
+      "level": "Advanced",
+      "summary": "Radioactive decay, half-life, fission and fusion.",
+      "texts": [
+        {
+          "title": "Advanced · Nuclear Chemistry",
+          "file": "Advanced_Nuclear_Chemistry.pdf"
+        }
+      ],
+      "videos": [],
+      "simulations": [
+        {
+          "slug": "alpha-decay",
+          "title": "Alpha Decay",
+          "type": "Simulation"
+        },
+        {
+          "slug": "beta-decay",
+          "title": "Beta Decay",
+          "type": "Simulation"
+        },
+        {
+          "slug": "nuclear-fission",
+          "title": "Nuclear Fission",
+          "type": "Simulation"
+        },
+        {
+          "slug": "radioactive-dating-game",
+          "title": "Radioactive Dating Game",
+          "type": "Interactive"
+        }
+      ],
+      "pathway": "energy"
+    },
+    {
+      "id": "chemical-kinetics",
+      "title": "Chemical Kinetics",
+      "level": "Advanced",
+      "summary": "Connect experimental rate laws to concentration changes.",
+      "texts": [
+        {
+          "title": "Advanced · Chemical Kinetics",
+          "file": "Advanced_Chemical_Kinetics.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "JpoOfrPKgmM",
+          "title": "Reaction Rate Factors",
+          "author": "The Organic Chemistry Tutor"
+        },
+        {
+          "id": "7I0Xg92_eA4",
+          "title": "Integrated Rate Laws: First and Second Order",
+          "author": "The Organic Chemistry Tutor"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "reactions-and-rates",
+          "title": "Reactions & Rates",
+          "type": "Simulation"
+        },
+        {
+          "slug": "reversible-reactions",
+          "title": "Reversible Reactions",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "energy"
+    },
+    {
+      "id": "thermodynamics-acidity",
+      "title": "Thermodynamics & Acidity",
+      "level": "Advanced",
+      "summary": "Relate acid dissociation equilibria to standard Gibbs energy.",
+      "texts": [
+        {
+          "title": "Advanced · Thermodynamics and Acidity",
+          "file": "Advanced_Thermodynamics_and_Acidity.pdf"
+        }
+      ],
+      "videos": [
+        {
+          "id": "FM2MpMbV0rw",
+          "title": "Acids and Bases Introduction",
+          "author": "The Organic Chemistry Tutor"
+        }
+      ],
+      "simulations": [
+        {
+          "slug": "acid-base-solutions",
+          "title": "Acid-Base Solutions",
+          "type": "Simulation"
+        },
+        {
+          "slug": "ph-scale",
+          "title": "pH Scale",
+          "type": "Simulation"
+        },
+        {
+          "slug": "reversible-reactions",
+          "title": "Reversible Reactions",
+          "type": "Simulation"
+        }
+      ],
+      "pathway": "energy"
+    }
+  ],
+  "pathways": [
+    {
+      "id": "foundations",
+      "title": "Chemistry foundations",
+      "level": "Middle School",
+      "overview": "05_Chemistry_foundations.pdf",
+      "blurb": "Build a particle model of matter, then use it to explain familiar materials and everyday changes.",
+      "steps": [
+        "matter-change",
+        "making-measurements",
+        "the-atom",
+        "properties-of-water",
+        "energy-phases",
+        "chemical-reactions"
+      ]
+    },
+    {
+      "id": "structure",
+      "title": "Structure, bonding & solutions",
+      "level": "High School",
+      "overview": "06_Structure_bonding_solutions.pdf",
+      "blurb": "Use patterns in the periodic table and models of bonding to explain molecules, polymers, and solutions.",
+      "steps": [
+        "periodic-table",
+        "chemical-bonding",
+        "organic-chemistry",
+        "macromolecules",
+        "solutions-concentration",
+        "acids-bases"
+      ]
+    },
+    {
+      "id": "energy",
+      "title": "Energy, kinetics & equilibrium",
+      "level": "Advanced",
+      "overview": "07_Energy_kinetics_equilibrium.pdf",
+      "blurb": "Distinguish the speed of change from its thermodynamic favorability, and explain equilibrium responses.",
+      "steps": [
+        "rates-of-reactions",
+        "chemical-kinetics",
+        "thermodynamics",
+        "le-chateliers-principle",
+        "thermodynamics-acidity",
+        "nuclear-chemistry"
+      ]
+    }
+  ],
+  "introduction": {
+    "id": "introduction",
+    "title": "Introduction to Chemistry",
+    "summary": "Overview of core topics",
+    "texts": [
+      {
+        "title": "01 · Module overview",
+        "file": "01_Module_overview.pdf"
+      },
+      {
+        "title": "02 · Atomic structure lesson",
+        "file": "02_Atomic_structure_lesson.pdf"
+      },
+      {
+        "title": "03 · Knowledge check",
+        "file": "03_Knowledge_check.pdf"
+      },
+      {
+        "title": "04 · Chemistry learning library",
+        "file": "04_Chemistry_learning_library.pdf"
+      },
+      {
+        "title": "Vector",
+        "file": "Vector.pdf"
+      }
+    ],
+    "videos": [
+      {
+        "id": "Qf07-8Jhhpc",
+        "title": "Ionic Bonding Introduction",
+        "author": "Tyler DeWitt"
+      },
+      {
+        "id": "aMU1RaRulSo",
+        "title": "Types of Chemical Reactions",
+        "author": "Tyler DeWitt"
+      },
+      {
+        "id": "-2AQgk7Py9g",
+        "title": "Kinetics and Reaction Rates",
+        "author": "Tyler DeWitt"
+      },
+      {
+        "id": "g6zUA-3f8pw",
+        "title": "Introduction to Thermochemistry and Enthalpy",
+        "author": "Tyler DeWitt"
+      }
+    ],
+    "simulations": [
+      {
+        "slug": "build-an-atom",
+        "title": "Build an Atom",
+        "type": "Interactive"
+      },
+      {
+        "slug": "states-of-matter",
+        "title": "States of Matter",
+        "type": "Simulation"
+      },
+      {
+        "slug": "density",
+        "title": "Density",
+        "type": "Simulation"
+      },
+      {
+        "slug": "balancing-chemical-equations",
+        "title": "Balancing Chemical Equations",
+        "type": "Interactive"
+      }
+    ]
+  }
+}
